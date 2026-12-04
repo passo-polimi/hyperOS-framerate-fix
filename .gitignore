@@ -1,0 +1,17 @@
+.gradle/
+.kotlin/
+.settings/
+.vscode/
+build/
+app/build/
+local.properties
+__pycache__/
+.venv/
+*.pyc
+.env
+.env.*
+*.log
+*.zip
+*.apk
+platform-tools-latest-windows/
+debug_session/
